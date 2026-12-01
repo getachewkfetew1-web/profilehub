@@ -3,68 +3,112 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ProfileHub</title>
+<title>Kfetew Getachew | Informatics Student</title>
+<meta name="description" content="Kfetew Getachew, second-year Informatics student. Profile, projects and contact links.">
 <style>
 :root{
-  --bg:#eef1f6; --surface:#ffffff; --ink:#14213d; --muted:#56627a;
-  --accent:#2f5bea; --line:#d5dbe7;
+  --bg:#f3f5f9; --surface:#ffffff; --ink:#14213d; --muted:#56627a;
+  --accent:#2f5bea; --line:#d9dfeb;
 }
 @media (prefers-color-scheme: dark){
   :root{ --bg:#0f1626; --surface:#18233a; --ink:#e8ecf5; --muted:#9aa7c0; --accent:#7f9cff; --line:#2a3858; }
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.6}
-main{max-width:640px;margin:0 auto;padding:40px 20px 64px}
-.hero{display:flex;gap:20px;align-items:center;margin-bottom:32px}
-.avatar{width:88px;height:88px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:36px;flex:none}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.65}
+main{max-width:680px;margin:0 auto;padding:48px 20px 64px}
+.hero{display:flex;gap:20px;align-items:center;margin-bottom:12px}
+.avatar{position:relative;width:104px;height:104px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:40px;flex:none;overflow:hidden}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 h1{margin:0;font-size:2rem;line-height:1.15}
 .tag{margin:4px 0 0;color:var(--muted)}
-h2{font-size:1.15rem;margin:36px 0 12px}
-p{max-width:60ch}
+.lead{font-size:1.1rem;margin:20px 0 0;max-width:58ch}
+h2{font-size:1.2rem;margin:44px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+p{max-width:62ch;margin:0 0 12px}
 .links{list-style:none;padding:0;margin:0;display:grid;gap:10px}
-.links a{display:flex;justify-content:space-between;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;font-family:system-ui,sans-serif}
+.links a{display:flex;justify-content:space-between;gap:12px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;font-family:system-ui,sans-serif;font-size:.95rem}
 .links a:hover,.links a:focus-visible{border-color:var(--accent);outline:none}
-.links span{color:var(--muted)}
-.projects{display:grid;gap:12px}
-.project{background:var(--surface);border-left:4px solid var(--accent);padding:14px 16px;border-radius:4px}
-.project h3{margin:0 0 4px;font-size:1rem}
-.project p{margin:0;color:var(--muted)}
-footer{margin-top:48px;color:var(--muted);font-size:.9rem}
+.links span{color:var(--muted);overflow-wrap:anywhere;text-align:right}
+.card{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);padding:16px 18px;border-radius:6px;margin-bottom:14px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p{margin:0 0 8px;color:var(--muted)}
+.card p:last-child{margin-bottom:0}
+.status{font-family:system-ui,sans-serif;font-size:.85rem;color:var(--accent)}
+.chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{font-family:system-ui,sans-serif;font-size:.9rem;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;font-family:system-ui,sans-serif;font-size:.95rem}
+dt{color:var(--muted)}
+dd{margin:0}
+.btn{display:inline-block;margin-top:20px;padding:12px 20px;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none;font-family:system-ui,sans-serif;font-size:.95rem}
+.btn:hover,.btn:focus-visible{opacity:.9;outline:2px solid var(--ink);outline-offset:2px}
+footer{margin-top:56px;color:var(--muted);font-size:.9rem}
 </style>
 </head>
 <body>
 <main>
-  <header class="hero">
-    <div class="avatar" aria-hidden="true">G</div>
-    <div>
-      <h1>Getachew K. Fetew</h1>
-      <p class="tag">Developer · Addis Ababa, Ethiopia</p>
+  <header>
+    <div class="hero">
+      <div class="avatar">K<img src="profile.jpg" alt="Photo of Kfetew Getachew" onerror="this.remove()"></div>
+      <div>
+        <h1>Kfetew Getachew</h1>
+        <p class="tag">Informatics student · Ethiopia</p>
+      </div>
     </div>
+    <p class="lead">Second-year Informatics student building web applications and sharing the progress openly on GitHub.</p>
+    <a class="btn" href="cv.pdf" download>Download my CV</a>
   </header>
 
   <section>
-    <h2>About</h2>
-    <p>Hello! I build things for the web. This is my profile hub: one place for my links, my projects, and how to reach me.</p>
+    <h2>About me</h2>
+    <p>I am Kfetew Getachew, a second-year Informatics student at DBUMMC. I study how software is designed, built and kept reliable, and I try to practise each new idea by building something real.</p>
+    <p>My main focus right now is web development. I started with HTML and CSS to build ProfileHub, my own profile site, and I am moving on to Python and Flask to build applications where people can create accounts and manage their own profiles safely.</p>
+    <p>I keep my work on GitHub so I can learn from feedback and improve step by step. I am open to study groups, team projects and internship opportunities, so feel free to contact me.</p>
   </section>
 
   <section>
-    <h2>Find me</h2>
-    <ul class="links">
-      <li><a href="https://github.com/getachewkfetew1-web">GitHub <span>getachewkfetew1-web</span></a></li>
-      <li><a href="mailto:you@example.com">Email <span>you@example.com</span></a></li>
-      <li><a href="https://t.me/yourname">Telegram <span>@yourname</span></a></li>
-    </ul>
+    <h2>Education</h2>
+    <dl>
+      <dt>Field</dt><dd>Informatics</dd>
+      <dt>Institution</dt><dd>DBUMMC</dd>
+      <dt>Level</dt><dd>Year 2, Semester 1</dd>
+    </dl>
   </section>
 
   <section>
     <h2>Projects</h2>
-    <div class="projects">
-      <div class="project"><h3>ProfileHub</h3><p>This page. A simple home for my profile and links.</p></div>
-      <div class="project"><h3>Your next project</h3><p>Add a short description here.</p></div>
+    <div class="card">
+      <h3>ProfileHub</h3>
+      <p>A personal profile website that gathers my introduction, projects and contact links in one page. It works on phones and follows the device's light or dark mode.</p>
+      <p class="status">Live on GitHub Pages</p>
+    </div>
+    <div class="card">
+      <h3>Secure account and profile app</h3>
+      <p>A web application built with Flask where users can create an account and manage their own profile, with a focus on secure sign-in.</p>
+      <p class="status">In progress</p>
     </div>
   </section>
 
-  <footer>© 2026 Getachew K. Fetew</footer>
+  <section>
+    <h2>Skills and learning</h2>
+    <ul class="chips">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>Python</li>
+      <li>Flask</li>
+      <li>Git and GitHub</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul class="links">
+      <li><a href="mailto:getachewkfetew1@gmail.com">Email <span>getachewkfetew1@gmail.com</span></a></li>
+      <li><a href="https://t.me/blockattack">Telegram <span>@blockattack</span></a></li>
+      <li><a href="https://github.com/getachewkfetew1-web">GitHub <span>getachewkfetew1-web</span></a></li>
+    </ul>
+  </section>
+
+  <footer>© 2026 Kfetew Getachew</footer>
 </main>
 </body>
 </html>
