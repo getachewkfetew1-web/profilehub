@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProfileHub</title>
+<style>
+:root{
+  --bg:#eef1f6; --surface:#ffffff; --ink:#14213d; --muted:#56627a;
+  --accent:#2f5bea; --line:#d5dbe7;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f1626; --surface:#18233a; --ink:#e8ecf5; --muted:#9aa7c0; --accent:#7f9cff; --line:#2a3858; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.6}
+main{max-width:640px;margin:0 auto;padding:40px 20px 64px}
+.hero{display:flex;gap:20px;align-items:center;margin-bottom:32px}
+.avatar{width:88px;height:88px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:36px;flex:none}
+h1{margin:0;font-size:2rem;line-height:1.15}
+.tag{margin:4px 0 0;color:var(--muted)}
+h2{font-size:1.15rem;margin:36px 0 12px}
+p{max-width:60ch}
+.links{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.links a{display:flex;justify-content:space-between;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;font-family:system-ui,sans-serif}
+.links a:hover,.links a:focus-visible{border-color:var(--accent);outline:none}
+.links span{color:var(--muted)}
+.projects{display:grid;gap:12px}
+.project{background:var(--surface);border-left:4px solid var(--accent);padding:14px 16px;border-radius:4px}
+.project h3{margin:0 0 4px;font-size:1rem}
+.project p{margin:0;color:var(--muted)}
+footer{margin-top:48px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div class="avatar" aria-hidden="true">G</div>
+    <div>
+      <h1>Getachew K. Fetew</h1>
+      <p class="tag">Developer · Addis Ababa, Ethiopia</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>Hello! I build things for the web. This is my profile hub: one place for my links, my projects, and how to reach me.</p>
+  </section>
+
+  <section>
+    <h2>Find me</h2>
+    <ul class="links">
+      <li><a href="https://github.com/getachewkfetew1-web">GitHub <span>getachewkfetew1-web</span></a></li>
+      <li><a href="mailto:you@example.com">Email <span>you@example.com</span></a></li>
+      <li><a href="https://t.me/yourname">Telegram <span>@yourname</span></a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project"><h3>ProfileHub</h3><p>This page. A simple home for my profile and links.</p></div>
+      <div class="project"><h3>Your next project</h3><p>Add a short description here.</p></div>
+    </div>
+  </section>
+
+  <footer>© 2026 Getachew K. Fetew</footer>
+</main>
+</body>
+</html>
